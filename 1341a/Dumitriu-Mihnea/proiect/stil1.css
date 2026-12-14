@@ -1,0 +1,171 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+#antet {
+    background-color : #668032;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+#antet button {
+    background-color: #EBF7E3;
+    color: #375F1B;
+    border: 2px solid #375F1B;
+    padding: 8px 14px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#antet button:hover{
+    background-color: #375F1B;
+    color: #ffffff;
+}
+
+nav {
+    background-color: #EBF7E3;
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #668032;
+    color: #ffffff;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #375F1B;
+    color: #EBF7E3;
+}
+
+nav a.activ {
+    background-color: #375F1B;
+    border: 2px solid #ffffff;
+}
+
+#main {
+    background-color: #9BD770;
+    color: #162909;
+    padding: 25px 40px;
+    min-height: 450px;
+}
+
+img {
+    border: 5px solid #EBF7E3;
+    max-width: 320px;
+    height: auto;
+    margin: 10px 10px 10px 0;
+}
+
+#logo {
+    max-width: 120px;
+}
+
+img.animata {
+    width: 25%;
+    max-width: none;
+    display: block;
+    position: relative;
+    animation: oscileaza 4s steps(4) infinite alternate;
+}
+
+@keyframes oscileaza {
+    0% {
+        left: 0%;
+    }
+    100% {
+        left: 75%;
+    }
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+th, td {
+    border: 1px solid #375F1B;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #668032;
+    color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #EBF7E3;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+form {
+    margin: 15px 0;
+}
+
+form label {
+    display: inline-block;
+    margin-right: 6px;
+    font-weight: bold;
+}
+
+form input {
+    padding: 6px;
+    margin: 4px 12px 4px 0;
+    border: 1px solid #375F1B;
+    border-radius: 4px;
+}
+
+form button, table button {
+    background-color: #375F1B;
+    color: #ffffff;
+    border: none;
+    padding: 7px 12px;
+    margin: 2px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+form button:hover, table button:hover {
+    background-color: #668032;
+}
+
+#mesaj-eroare {
+    color: #9b0000;
+    font-weight: bold;
+}
+
+#mesaj-auth {
+    font-weight: bold;
+}
+
+footer {
+    background-color: #375F1B;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+}
