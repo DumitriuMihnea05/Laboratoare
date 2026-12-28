@@ -14,5 +14,73 @@
         <button type="button" id="btn-fundal">Schimbă fundalul secțiunii</button>
     </div>
 
+    <nav>
+        <ul>
+            <li><a href="index.html">Acasă</a></li>
+            <li><a href="pagina1.html">Animale domestice</a></li>
+            <li><a href="pagina2.html">Animale sălbatice</a></li>
+            <li><a href="pagina3.html" class="activ">Catalog produse</a></li>
+        </ul>
+    </nav>
+
+    <div id="main">
+        <div id="zona-autentificare">
+            <h2>Autentificare utilizator</h2>
+            <form id="form-auth">
+                <label for="auth-user">Nume utilizator:</label>
+                <input type="text" id="auth-user" required>
+
+                <label for="auth-pass">Parolă:</label>
+                <input type="password" id="auth-pass" required>
+
+                <button type="button" id="btn-inregistrare">Înregistrare</button>
+                <button type="submit" id="btn-autentificare">Autentificare</button>
+            </form>
+            <p id="mesaj-auth"></p>
+        </div>
+
+        <div id="zona-gestiune" style="display: none;">
+            <h2>Gestiune produse pentru animale</h2>
+
+            <form id="form-produs">
+                <input type="hidden" id="produs-index" value="-1">
+
+                <label for="produs-nume">Denumire produs:</label>
+                <input type="text" id="produs-nume">
+
+                <label for="produs-categorie">Categorie:</label>
+                <input type="text" id="produs-categorie">
+
+                <label for="produs-specie">Specie destinată:</label>
+                <input type="text" id="produs-specie">
+
+                <label for="produs-pret">Preț (lei):</label>
+                <input type="number" id="produs-pret" step="0.01">
+
+                <button type="submit" id="btn-salveaza">Salvează produsul</button>
+                <button type="button" id="btn-reincarca">Reîncarcă de pe server</button>
+            </form>
+            <p id="mesaj-eroare"></p>
+
+            <table id="tabel-produse">
+                <thead>
+                    <tr>
+                        <th>Denumire produs</th>
+                        <th>Categorie</th>
+                        <th>Specie destinată</th>
+                        <th>Preț (lei)</th>
+                        <th>Acțiuni</th>
+                    </tr>
+                </thead>
+                <tbody id="corp-tabel-produse"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <footer>
+        Copyright FSA gr. 1341a 2026-2027 - Dumitriu Mihnea 
+    </footer>
+
+    <script src="js/scripturi.js"></script>
 </body>
 </html>
