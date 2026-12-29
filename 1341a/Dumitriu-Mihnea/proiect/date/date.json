@@ -1,0 +1,50 @@
+[
+    {
+        "nume": "Hrană uscată câini adulți 10kg",
+        "categorie": "Alimentație",
+        "specie": "Câine",
+        "pret": 145.50
+    },
+    {
+        "nume": "Nisip igienic silicat 5L",
+        "categorie": "Igienă",
+        "specie": "Pisică",
+        "pret": 34.99
+    },
+    {
+        "nume": "Colivie spațioasă cu accesorii",
+        "categorie": "Adăpost",
+        "specie": "Papagal",
+        "pret": 210.00
+    },
+    {
+        "nume": "Lesă retractabilă 5 metri",
+        "categorie": "Accesorii plimbare",
+        "specie": "Câine",
+        "pret": 65.00
+    },
+    {
+        "nume": "Ansamblu de joacă și zgâriat",
+        "categorie": "Jucării",
+        "specie": "Pisică",
+        "pret": 189.90
+    },
+    {
+        "nume": "Amestec semințe și vitamine 1kg",
+        "categorie": "Alimentație",
+        "specie": "Papagal",
+        "pret": 18.50
+    },
+    {
+        "nume": "Bol dublu din inox antiderapant",
+        "categorie": "Accesorii masă",
+        "specie": "Câine / Pisică",
+        "pret": 29.00
+    },
+    {
+        "nume": "Șampon blând pentru blană sensibilă",
+        "categorie": "Îngrijire",
+        "specie": "Câine",
+        "pret": 42.75
+    }
+]
